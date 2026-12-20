@@ -1,0 +1,13 @@
+kafka:
+  bootstrap-servers: localhost:9092
+  packet-topic: packet-transfer
+  file-topic: file-transfer
+  group-id: kafka-transfer
+  chunk-size: 512000
+  max-packet-size-bytes: 900000
+  max-file-size-bytes: 1073741824
+  receive-timeout-ms: 300000
+  security:
+    # Use SASL_SSL or SSL and add kafka.client.properties.* settings for secured brokers.
+    protocol: PLAINTEXT
+

@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# Local runtime data
+logs/
+received/
+*.log
+*.log.gz
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
